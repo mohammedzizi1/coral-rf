@@ -1,0 +1,13 @@
+GitHub link to add to the paper
+
+Recommended repository URL:
+https://github.com/mohammedzizi1/coral-rf
+
+Recommended sentence:
+The source code and reproducibility notebook for CoRAL-RF are available at: https://github.com/mohammedzizi1/coral-rf.
+
+Suggested repository name:
+coral-rf
+
+Suggested release tag before submission:
+v1.0.0

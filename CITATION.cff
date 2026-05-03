@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "CoRAL-RF: Conformal LLM-Guided Random-Forest–LSTM Retail Forecaster"
+message: "If you use this software, please cite the associated paper and this repository."
+type: software
+authors:
+  - family-names: "Zizi"
+    given-names: "Mohammed"
+  - family-names: "Chafi"
+    given-names: "Anas"
+  - family-names: "El Hammoumi"
+    given-names: "Mohammed"
+keywords:
+  - retail demand forecasting
+  - uncertainty quantification
+  - large language models
+  - random forest
+  - LSTM
+  - conformal prediction
+  - inventory optimization
+license: MIT
+repository-code: "https://github.com/mohammedzizi1/coral-rf"
+version: "1.0.0"
+date-released: "2026-05-03"
