@@ -10,12 +10,15 @@ This repository is prepared to support a scientific paper and to provide a perma
 .
 ├── notebooks/
 │   ├── CoRAL_RF.ipynb
-│   └── CoRAL_RF_clean.ipynb
+│   ├── CoRAL_RF_clean.ipynb
+│   └── CoRAL_RF_reviewer_experiments.ipynb
 ├── scripts/
-│   └── coral_rf_notebook_export.py
+│   ├── coral_rf_notebook_export.py
+│   └── reviewer_alignment_experiments.py
 ├── docs/
 │   ├── MODEL_CARD.md
 │   ├── REPRODUCIBILITY_CHECKLIST.md
+│   ├── REVIEWER_EXPERIMENTS.md
 │   └── paper_github_link.txt
 ├── figures/
 │   └── .gitkeep
@@ -71,6 +74,17 @@ Additional notebook outputs include uncertainty diagnostics, feature importance,
 3. Restart the runtime when prompted.
 4. Run the dependency cell again, then run the notebook from top to bottom.
 
+### Reviewer-alignment experiment extension
+
+The M5-only reviewer experiment extension adds controlled Qwen and shuffled-Qwen ablations, dependence-aware statistical tests with Holm correction, conformalized strong baselines, detailed gate diagnostics, and inventory sensitivity analysis.
+
+1. Run the complete `notebooks/CoRAL_RF.ipynb` in Colab.
+2. Keep the same runtime active.
+3. Run the code cell in `notebooks/CoRAL_RF_reviewer_experiments.ipynb`.
+4. Collect the new outputs from `/content/paper_outputs`.
+
+See `docs/REVIEWER_EXPERIMENTS.md` for the complete experiment specification and output list.
+
 ### Option 2: Run locally
 
 Python 3.10+ is recommended.
@@ -100,6 +114,8 @@ When executed, the notebook writes paper-support artifacts such as:
 - `CITATION.cff`,
 - `requirements.txt`,
 - final ZIP export.
+
+The reviewer extension additionally writes LLM/context ablations, dependence-aware statistical results, conformalized-baseline comparisons, gate-regime diagnostics, inventory-sensitivity tables, and a cautious automated interpretation.
 
 ## How to cite
 
